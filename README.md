@@ -21,6 +21,7 @@ This is a repository of Solved Questions
 | [0074-search-a-2d-matrix](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -181,6 +182,7 @@ This is a repository of Solved Questions
 | [0020-valid-parentheses](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0020-valid-parentheses) |
 | [0022-generate-parentheses](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0022-generate-parentheses) |
 | [0058-length-of-last-word](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0058-length-of-last-word) |
+| [0079-word-search](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0115-distinct-subsequences) |
 | [0139-word-break](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0139-word-break) |
 | [0344-reverse-string](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0344-reverse-string) |
@@ -205,6 +207,7 @@ This is a repository of Solved Questions
 ## Depth-First Search
 |  |
 | ------- |
+| [0079-word-search](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0079-word-search) |
 | [0094-binary-tree-inorder-traversal](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0094-binary-tree-inorder-traversal) |
 | [0100-same-tree](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0100-same-tree) |
 ## Breadth-First Search
@@ -309,6 +312,7 @@ This is a repository of Solved Questions
 | [0063-unique-paths-ii](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0074-search-a-2d-matrix) |
+| [0079-word-search](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0079-word-search) |
 | [0240-search-a-2d-matrix-ii](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0240-search-a-2d-matrix-ii) |
 | [0542-01-matrix](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0542-01-matrix) |
 | [0867-transpose-matrix](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0867-transpose-matrix) |
@@ -334,6 +338,7 @@ This is a repository of Solved Questions
 | [0047-permutations-ii](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0047-permutations-ii) |
 | [0051-n-queens](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0078-subsets) |
+| [0079-word-search](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0079-word-search) |
 | [0090-subsets-ii](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0090-subsets-ii) |
 ## Dynamic Programming
 |  |
