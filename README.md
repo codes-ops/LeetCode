@@ -195,6 +195,7 @@ This is a repository of Solved Questions
 | [1496-path-crossing](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/1496-path-crossing) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [1927-sum-game](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/1927-sum-game) |
+| [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3110-score-of-a-string](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/3110-score-of-a-string) |
 ## Tree
 |  |
