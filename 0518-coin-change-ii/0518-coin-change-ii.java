@@ -1,17 +1,16 @@
 class Solution {
-    static int func(int i,int target,int[] arr,int sum,int[][] dp){
-        // int[][] dp = new int[101][101];
-        if(sum==target){
+    static int func(int i,int amount,int[] arr,int sum,int[][] dp){
+        if(sum==amount){
             return 1;
         }
-        if(sum > target || i>=arr.length){
+        if(sum > amount || i>=arr.length){
             return 0;
         }
         if(dp[i][sum]!= -1){
             return dp[i][sum];
         }
-        int c1 = func(i,target,arr,sum+arr[i],dp);
-        int c2 = func(i+1,target,arr,sum,dp);
+        int c1 = func(i,amount,arr,sum+arr[i],dp);//take
+        int c2 = func(i+1,amount,arr,sum,dp);// not take
 
         dp[i][sum] = c1 + c2;
         return dp[i][sum];
