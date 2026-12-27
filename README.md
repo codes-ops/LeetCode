@@ -14,6 +14,7 @@ This is a repository of Solved Questions
 | [0047-permutations-ii](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0051-n-queens) |
+| [0054-spiral-matrix](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0064-minimum-path-sum) |
@@ -168,6 +169,7 @@ This is a repository of Solved Questions
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0054-spiral-matrix) |
 | [0258-add-digits](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0258-add-digits) |
 | [0412-fizz-buzz](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0412-fizz-buzz) |
 | [0682-baseball-game](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0682-baseball-game) |
@@ -310,6 +312,7 @@ This is a repository of Solved Questions
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0074-search-a-2d-matrix) |
