@@ -80,6 +80,7 @@ This is a repository of Solved Questions
 | [3232-find-if-digit-game-can-be-won](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/3232-find-if-digit-game-can-be-won) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3512-minimum-operations-to-make-array-sum-divisible-by-k](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/3512-minimum-operations-to-make-array-sum-divisible-by-k) |
+| [3668-restore-finishing-order](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/3668-restore-finishing-order) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3875-construct-uniform-parity-array-i](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/3875-construct-uniform-parity-array-i) |
 ## Binary Search
@@ -303,6 +304,7 @@ This is a repository of Solved Questions
 | [2540-minimum-common-value](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/2540-minimum-common-value) |
 | [2657-find-the-prefix-common-array-of-two-arrays](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/2657-find-the-prefix-common-array-of-two-arrays) |
 | [3176-find-the-maximum-length-of-a-good-subsequence-i](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/3176-find-the-maximum-length-of-a-good-subsequence-i) |
+| [3668-restore-finishing-order](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/3668-restore-finishing-order) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Counting
 |  |
