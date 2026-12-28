@@ -24,6 +24,7 @@ This is a repository of Solved Questions
 | [0075-sort-colors](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0075-sort-colors) |
 | [0078-subsets](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0078-subsets) |
 | [0079-word-search](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0079-word-search) |
+| [0085-maximal-rectangle](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0085-maximal-rectangle) |
 | [0090-subsets-ii](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0090-subsets-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -166,6 +167,7 @@ This is a repository of Solved Questions
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0020-valid-parentheses) |
+| [0085-maximal-rectangle](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0085-maximal-rectangle) |
 | [0094-binary-tree-inorder-traversal](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0094-binary-tree-inorder-traversal) |
 | [0682-baseball-game](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0682-baseball-game) |
 ## Simulation
@@ -321,6 +323,7 @@ This is a repository of Solved Questions
 | [0064-minimum-path-sum](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0064-minimum-path-sum) |
 | [0074-search-a-2d-matrix](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0079-word-search) |
+| [0085-maximal-rectangle](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0085-maximal-rectangle) |
 | [0240-search-a-2d-matrix-ii](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0240-search-a-2d-matrix-ii) |
 | [0542-01-matrix](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0542-01-matrix) |
 | [0867-transpose-matrix](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0867-transpose-matrix) |
@@ -358,6 +361,7 @@ This is a repository of Solved Questions
 | [0063-unique-paths-ii](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0070-climbing-stairs) |
+| [0085-maximal-rectangle](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0085-maximal-rectangle) |
 | [0115-distinct-subsequences](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0115-distinct-subsequences) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0139-word-break](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0139-word-break) |
@@ -460,4 +464,8 @@ This is a repository of Solved Questions
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0149-max-points-on-a-line) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0085-maximal-rectangle](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0085-maximal-rectangle) |
 <!---LeetCode Topics End-->
