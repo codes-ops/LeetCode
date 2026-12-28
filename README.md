@@ -14,6 +14,7 @@ This is a repository of Solved Questions
 | [0047-permutations-ii](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0047-permutations-ii) |
 | [0048-rotate-image](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0048-rotate-image) |
 | [0051-n-queens](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0051-n-queens) |
+| [0053-maximum-subarray](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0055-jump-game) |
 | [0063-unique-paths-ii](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0063-unique-paths-ii) |
@@ -236,6 +237,7 @@ This is a repository of Solved Questions
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0053-maximum-subarray) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0169-majority-element) |
 | [0240-search-a-2d-matrix-ii](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0240-search-a-2d-matrix-ii) |
@@ -348,6 +350,7 @@ This is a repository of Solved Questions
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0022-generate-parentheses) |
+| [0053-maximum-subarray](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0053-maximum-subarray) |
 | [0055-jump-game](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0055-jump-game) |
 | [0062-unique-paths](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0062-unique-paths) |
 | [0063-unique-paths-ii](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0063-unique-paths-ii) |
