@@ -84,6 +84,7 @@ This is a repository of Solved Questions
 | [3668-restore-finishing-order](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/3668-restore-finishing-order) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3875-construct-uniform-parity-array-i](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/3875-construct-uniform-parity-array-i) |
+| [3925-concatenate-array-with-reverse](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/3925-concatenate-array-with-reverse) |
 ## Binary Search
 |  |
 | ------- |
@@ -182,6 +183,7 @@ This is a repository of Solved Questions
 | [2221-find-triangular-sum-of-an-array](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/2221-find-triangular-sum-of-an-array) |
 | [2482-difference-between-ones-and-zeros-in-row-and-column](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/2482-difference-between-ones-and-zeros-in-row-and-column) |
 | [2974-minimum-number-game](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/2974-minimum-number-game) |
+| [3925-concatenate-array-with-reverse](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/3925-concatenate-array-with-reverse) |
 ## String
 |  |
 | ------- |
