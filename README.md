@@ -116,6 +116,7 @@ This is a repository of Solved Questions
 | ------- |
 | [0027-remove-element](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0075-sort-colors) |
+| [0151-reverse-words-in-a-string](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0151-reverse-words-in-a-string) |
 | [0283-move-zeroes](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0344-reverse-string) |
@@ -193,6 +194,7 @@ This is a repository of Solved Questions
 | [0079-word-search](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0079-word-search) |
 | [0115-distinct-subsequences](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0115-distinct-subsequences) |
 | [0139-word-break](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0139-word-break) |
+| [0151-reverse-words-in-a-string](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0151-reverse-words-in-a-string) |
 | [0344-reverse-string](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0344-reverse-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0387-first-unique-character-in-a-string) |
 | [0392-is-subsequence](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0392-is-subsequence) |
