@@ -7,6 +7,7 @@ This is a repository of Solved Questions
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0001-two-sum) |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0035-search-insert-position) |
 | [0041-first-missing-positive](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0041-first-missing-positive) |
@@ -114,6 +115,7 @@ This is a repository of Solved Questions
 ## Two Pointers
 |  |
 | ------- |
+| [0026-remove-duplicates-from-sorted-array](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0075-sort-colors) |
 | [0151-reverse-words-in-a-string](https://github.com/codes-ops/Data-Structures-Algorithms/tree/master/0151-reverse-words-in-a-string) |
